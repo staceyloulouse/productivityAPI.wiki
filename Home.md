@@ -1,6 +1,6 @@
 Welcome to the productivityAPI wiki!
 
-This is a demonstration of a send notice api that will provide 6 main functional features to the end user:
+This is an overview of the send notice api that will provide 6 main functional features to the end user:
 
 1. review units of the complex
 2. review notices that have been created (logs with timestamp)
